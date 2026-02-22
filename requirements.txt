@@ -1,0 +1,5 @@
+fastmcp
+arxiv
+bibtexparser
+requests
+click
